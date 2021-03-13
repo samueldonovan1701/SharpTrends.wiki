@@ -47,26 +47,30 @@
 <table>
     <tr>
         <th>Class Name</th>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#params">AutocompleteParams</a></code>        </td>
+        <td colspan=2><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#params">AutocompleteParams</a></code>        </td>
     </tr>
     <tr>
-        <th colspan=2>Fields</th>
+        <th colspan=3>Fields</th>
     </tr>
     <tr>
         <th>Type</th>
         <th>Field Name</th>
+        <th>Default</th>
     </tr>
     <tr>
         <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale">Locale</a></code></td>
         <td><code>Locale</code>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale#default">Locales.Default</a></code></td>
     </tr>
     <tr>
         <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TimeZone">TimeZone</a></code></td>
         <td><code>TimeZone</code></td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TimeZone#default">TimeZones.Default</a></code></td>
     </tr>
     <tr>
         <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.string?view=net-5.0">string</a></code></td>
         <td><code>Snippet</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.string.empty?view=net-5.0">String.Empty</a></code></td>
     </tr>
 </table>
 
