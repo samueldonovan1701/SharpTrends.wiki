@@ -1,4 +1,6 @@
-<h2>Info</h2>
+Used to find the trending searches for a given day.
+
+<h1>Info</h1>
 
 <table>
     <tr>
@@ -7,7 +9,7 @@
     </tr>
     <tr>
         <th>Endpoint</th>
-        <td colspan=2><code>https://trends.google.com/trends/trendingsearches/daily</code></td>
+        <td colspan=2><code><a href="https://trends.google.com/trends/trendingsearches/daily">https://trends.google.com/trends/trendingsearches/daily</a></code></td>
     </tr>
     <tr>
         <th>Namespace</th>
@@ -82,7 +84,13 @@
     </tr>
 </table>
 
-<b>NOTE:</b> The purpose of <code>ns</code> is unknown.
+<h2>TrendingSearch</h2>
+See <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TrendingSearch">TrendingSearch</a> class
+
+<h1>Notes</h1>
+<ul>
+    <li>The purpose of <code>ns</code> is unknown</li>
+</ul>
 
 <h1> Example </h1>
 
@@ -95,7 +103,7 @@ foreach (var trendingSearch in data)
 }
 ```
 
-
+***
 <h1>Backend</h1>
 <h2>Request URI Format</h2>
 <code>https://trends.google.com/trends/api/dailytrends?hl=<b>{Locale.Code}</b>&tz=<b>{-TimeZpme.UTC_Offset.Minutes}</b>&ed=<b>{Date.ToString("yyyyMMdd")}</b>&geo=<b>{GeoCode.ID}</b>&ns=<b>{ns}</b></code>
@@ -157,3 +165,10 @@ foreach (var trendingSearch in data)
     }
 }
 ```
+
+***
+<h1>See also</h1>
+<ul>
+    <li><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TrendingSearch">TrendingSearch</a> class</li>
+    <li><a href="https://trends.google.com/trends/trendingsearches/daily">https://trends.google.com/trends/trendingsearches/daily</a>
+</ul>
