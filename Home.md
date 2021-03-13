@@ -1,1 +1,3 @@
-Welcome to the SharpTrends wiki!
+# How to Read this Wiki
+
+
