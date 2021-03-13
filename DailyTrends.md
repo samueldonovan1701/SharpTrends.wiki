@@ -53,34 +53,40 @@ Used to find the trending searches for a given day.
 <table>
     <tr>
         <th>Class Name</th>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#params">AutocompleteParams</a></code>        </td>
+        <td colspan=2><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#params">AutocompleteParams</a></code>        </td>
     </tr>
     <tr>
-        <th colspan=2>Fields</th>
+        <th colspan=3>Fields</th>
     </tr>
     <tr>
         <th>Type</th>
         <th>Field Name</th>
+        <th>Default</th>
     </tr>
     <tr>
         <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale">Locale</a></code></td>
         <td><code>Locale</code>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale#default">Locales.Default</a></code></td>
     </tr>
     <tr>
         <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TimeZone">TimeZone</a></code></td>
         <td><code>TimeZone</code></td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TimeZone#default">TimeZones.Default</a></code></td>
     </tr>
     <tr>
         <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/GeoCode">GeoCode</a></code></td>
         <td><code>GeoCode</code></td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/GeoCode#default">GeoCodes.Default</a></code></td>
     </tr>
     <tr>
         <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=net-5.0">DateTime</a></code></td>
         <td><code>Date</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.datetime.today?view=net-5.0#System_DateTime_Today">DateTime.Today</a></code></td>
     </tr>
     <tr>
         <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.int32?view=net-5.0">int</a></code></td>
         <td><code>ns</code></td>
+        <td><code>15</code></td>
     </tr>
 </table>
 
