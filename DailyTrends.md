@@ -6,12 +6,12 @@
         <td colspan=2>Client Extension</td>
     </tr>
     <tr>
-        <th>Namespace</th>
-        <td colspan=2><code>SharpTrends.DailyTrends</code></td>
+        <th>Endpoint</th>
+        <td colspan=2><code>https://trends.google.com/trends/trendingsearches/daily</code></td>
     </tr>
     <tr>
-        <th>Endpoint</th>
-        <td><code>https://trends.google.com/trends/trendingsearches/daily</code></td>
+        <th>Namespace</th>
+        <td colspan=2><code>SharpTrends.DailyTrends</code></td>
     </tr>
     <tr>
         <th rowspan=7>Methods</th>
