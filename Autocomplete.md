@@ -39,7 +39,7 @@
 <table>
     <tr>
         <th>Class Name</th>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete/_edit#params">AutocompleteParams</a></code>        </td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#params">AutocompleteParams</a></code>        </td>
     </tr>
     <tr>
         <th colspan=2>Fields</th>
