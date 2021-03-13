@@ -1,3 +1,5 @@
+<b>Used to find a given search's <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Topic">Topic</a>.</b>
+
 <h2>Info</h2>
 
 <table>
