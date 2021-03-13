@@ -11,7 +11,7 @@
     </tr>
     <tr>
         <th>Endpoint</th>
-        <td colspan=2><code>https://trends.google.com/trends/</code> (Search bar)</td>
+        <td colspan=2><code><a href="https://trends.google.com/trends/">https://trends.google.com/trends/</a></code> (Search bar)</td>
     </tr>
     <tr>
         <th>Namespace</th>
@@ -114,10 +114,7 @@ foreach (var topic in data)
 ***
 <h1>See also</h1>
 <ul>
-    <li>
-        <a href="https://samueldonovan1701.github.io/SharpTrends/midlookup.html">MID Lookup tool</a>
-    </li>
-    <li>
-        <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Topic">Topic</a> class
-    </li>
+    <li><a href="https://samueldonovan1701.github.io/SharpTrends/midlookup.html">MID Lookup tool</a></li>
+    <li><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Topic">Topic</a> class</li>
+    <li><a href="https://trends.google.com/trends/">https://trends.google.com/trends/</a></li>
 </ul>
