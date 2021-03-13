@@ -1,6 +1,6 @@
 <b>Used to find a given search's <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Topic">Topic</a>.</b>
 
-<h2>Info</h2>
+<h1>Info</h1>
 
 <table>
     <tr>
@@ -68,7 +68,16 @@
     </tr>
 </table>
 
-<h1> Example </h1>
+<h2>Topic</h2>
+See <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Topic">Topic</a> class
+
+<h1>Notes</h1>
+<ul>
+    <li>Not all searches will have associated topics</li>
+    <li>Providing an empty string will result in an empty list returned</li>
+</ul>
+
+<h1>Example</h1>
 
 ```csharp
 var client = new SharpTrends.Client();
@@ -101,7 +110,7 @@ foreach (var topic in data)
 }
 ```
 
-<h2>See also</h2>
+<h1>See also</h1>
 <ul>
     <li>
         <a href="https://samueldonovan1701.github.io/SharpTrends/midlookup.html">MID Lookup tool</a>
