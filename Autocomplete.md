@@ -100,3 +100,13 @@ foreach (var topic in data)
     }
 }
 ```
+
+<h2>See also</h2>
+<ul>
+    <li>
+        <a href="https://samueldonovan1701.github.io/SharpTrends/midlookup.html">MID Lookup tool</a>
+    </li>
+    <li>
+        <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Topic">Topic</a> class
+    </li>
+</ul>
