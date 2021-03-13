@@ -1,0 +1,159 @@
+<h2>Info</h2>
+
+<table>
+    <tr>
+        <th>Category</th>
+        <td colspan=2>Client Extension</td>
+    </tr>
+    <tr>
+        <th>Namespace</th>
+        <td colspan=2><code>SharpTrends.DailyTrends</code></td>
+    </tr>
+    <tr>
+        <th>Endpoint</th>
+        <td><code>https://trends.google.com/trends/trendingsearches/daily</code></td>
+    </tr>
+    <tr>
+        <th rowspan=7>Methods</th>
+        <th>Return Type</th>
+        <th>Function Signature</th>
+    </tr>
+    <tr>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TrendingSearch">TrendingSearch</a>&gt;&gt;</code></td>
+        <td><code>DailyTrends(<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#params">DailyTrendsParams</a> p)</code></td>
+    </tr>
+    <tr>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TrendingSearch">TrendingSearch</a>&gt;&gt;</code></td>
+        <td><code>DailyTrendsAsync(<a href="https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=net-5.0">DateTime date</a>)</code></td>
+    </tr>
+    <tr>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TrendingSearch">TrendingSearch</a>&gt;&gt;</code></td>
+        <td><code>DailyTrendsAsync()</code></td>
+    </tr>
+    <tr>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TrendingSearch">TrendingSearch</a>&gt;</code></td>
+        <td><code>DailyTrends(<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#params">DailyTrendsParams</a> p)</code></td>
+    </tr>
+    <tr>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TrendingSearch">TrendingSearch</a>&gt;</code></td>
+        <td><code>DailyTrends(<a href="https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=net-5.0">DateTime date</a>)</code></td></td>
+    </tr>
+    <tr>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TrendingSearch">TrendingSearch</a>&gt;</code></td>
+        <td><code>DailyTrends()</code></td></td>
+    </tr>
+</table>
+
+
+<h1>Models</h1>
+<h2>Params</h2>
+
+<table>
+    <tr>
+        <th>Class Name</th>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#params">AutocompleteParams</a></code>        </td>
+    </tr>
+    <tr>
+        <th colspan=2>Fields</th>
+    </tr>
+    <tr>
+        <th>Type</th>
+        <th>Field Name</th>
+    </tr>
+    <tr>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale">Locale</a></code></td>
+        <td><code>Locale</code>
+    </tr>
+    <tr>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TimeZone">TimeZone</a></code></td>
+        <td><code>TimeZone</code></td>
+    </tr>
+    <tr>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/GeoCode">GeoCode</a></code></td>
+        <td><code>GeoCode</code></td>
+    </tr>
+    <tr>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=net-5.0">DateTime</a></code></td>
+        <td><code>Date</code></td>
+    </tr>
+    <tr>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.int32?view=net-5.0">int</a></code></td>
+        <td><code>ns</code></td>
+    </tr>
+</table>
+
+<b>NOTE:</b> The purpose of <code>ns</code> is unknown.
+
+<h1> Example </h1>
+
+```csharp
+var client = new SharpTrends.Client();
+List<TrendingSearch> data = client.DailyTrends();
+foreach (var trendingSearch in data)
+{
+    Console.WriteLine($"{trendingSearch.Title}");
+}
+```
+
+
+<h1>Backend</h1>
+<h2>Request URI Format</h2>
+<code>https://trends.google.com/trends/api/dailytrends?hl=<b>{Locale.Code}</b>&tz=<b>{-TimeZpme.UTC_Offset.Minutes}</b>&ed=<b>{Date.ToString("yyyyMMdd")}</b>&geo=<b>{GeoCode.ID}</b>&ns=<b>{ns}</b></code>
+
+<h2>Response JSON Format</h2>
+
+```
+)]}',
+{
+    "default":
+    {
+        "endDateForNExtRequest": string,
+        "rssFeedPageUrl": string,
+        "trendingSearchesDays": 
+        [
+            {
+                "date": string, 
+                "formattedDate": string, 
+                "trendingSearches":
+                [
+                    {
+                        "articles":
+                        [
+                            {
+                                "image":
+                                {
+                                    "imageUrl": string,
+                                    "newsUrl": string,
+                                    "source": string
+                                },
+                                "snippet": string,
+                                "source": string,
+                                "timeAgo": string,
+                                "title": string,
+                                "url": string
+                            },
+                            {...}
+                        ],
+                        "formattedTraffic": string,
+                        "image":
+                        {
+                            "imageUrl": string,
+                            "newsUrl": string,
+                            "source": string
+                        },
+                        "relatedQueries": [],
+                        "shareUrl": string,
+                        "title":
+                        {
+                            "exploreLink": string,
+                            "query": string
+                        }
+                    },
+                    {...}
+                ]
+            },
+            {...}
+        ]
+    }
+}
+```
