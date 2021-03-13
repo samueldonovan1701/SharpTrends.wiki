@@ -6,6 +6,10 @@
         <td colspan=2>Client Extension</td>
     </tr>
     <tr>
+        <th>Endpoint</th>
+        <td colspan=2><code>https://trends.google.com/trends/</code> (Search bar)</td>
+    </tr>
+    <tr>
         <th>Namespace</th>
         <td colspan=2><code>SharpTrends.Autocomplete</code></td>
     </tr>
