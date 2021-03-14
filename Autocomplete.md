@@ -143,8 +143,6 @@ foreach (var topic in data)
 }
 ```
 
-***
-
 <h1>See also</h1>
 <ul>
     <li><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Explore">Explore</a></li>
