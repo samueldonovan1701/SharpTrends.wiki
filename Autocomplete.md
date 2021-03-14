@@ -11,7 +11,7 @@
     </tr>
     <tr>
         <th>Description</th>
-        <td colspan=2>Returns a list of suggested <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#returns">Topics</a> given a text snippet.</td>
+        <td colspan=2>Returns a list of suggested <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#returns">Topics</a> given a text snippet</td>
     </tr>
     <tr>
         <th>Namespace</th>
