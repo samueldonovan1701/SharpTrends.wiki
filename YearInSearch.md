@@ -140,8 +140,9 @@
 
 <h1>Notes</h1>
 <ul>
-    <li>Not every GeoCode is available for every year (we are working on a tool where you can look up which are when)</li>
+    <li>Not every geo code will have results for every year (we are working on a tool where you can look up which are when)</li>
     <li>Selecting an invalid GeoCode/Year pair will result in an empty list</li>
+    <li>Using geo codes more specific than just the country will result in undefined behaviour</li>
     <li>Results are available the year <b>after</b> the year has past</li>
     <li>The earliest year available is 2001</li>
     <li>Each list will have exactly 10 items</li>
@@ -163,8 +164,8 @@ foreach(var kvp in data)
 
 <h1>See also</h1>
 <ul>
-    <li><a href="https://trends.google.com/trends/yis/2020/GLOBAL/"></a>https://trends.google.com/trends/yis/2020/GLOBAL/</li>
-    <li><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Parameter-Fields"></a>SharpTrends common paramter fields</li>
+    <li><a href="https://trends.google.com/trends/yis/2020/GLOBAL/">https://trends.google.com/trends/yis/2020/GLOBAL/</a></li>
+    <li><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Parameter-Fields">SharpTrends common paramter fields</a></li>
 </ul>
 
 ***
