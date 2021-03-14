@@ -130,7 +130,7 @@
         <td>The trending search's title</td>
     </tr>
     <tr>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models#image">Image</a></code></td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models#image">SharpTrends.Image</a></code></td>
         <td><code>Image</code>
         <td><code><a href="https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null">null</a></code></td>
         <td>A related image</td>
@@ -142,7 +142,7 @@
         <td>A list of related search queries</td>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models#article">Articles</a>&gt;</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models#article">SharpTrends.Article</a>&gt;</code></td>
         <td><code>Articles</code>
         <td>Empty list</td>
         <td>A list of related articles</td>
