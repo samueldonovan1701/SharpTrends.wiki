@@ -144,6 +144,15 @@ foreach (var topic in data)
 ```
 
 ***
+
+<h1>See also</h1>
+<ul>
+    <li><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Explore">Explore</a></li>
+    <li><a href="https://samueldonovan1701.github.io/SharpTrends/midlookup.html">MID Lookup tool</a></li>
+    <li><a href="https://trends.google.com/trends/">https://trends.google.com/trends/</a></li>
+</ul>
+
+***
 <h1>Backend</h1>
 <h2>Request URI Format</h2>
 <code>https://trends.google.com/trends/api/autocomplete/<b>{Snippet}</b>?hl=<b>{Locale.Code}</b>&tz=<b>{-TimeZone.UTC_Offset.Minutes}</b></code>
@@ -164,11 +173,3 @@ foreach (var topic in data)
     }
 }
 ```
-***
-
-<h1>See also</h1>
-<ul>
-    <li><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Explore">Explore</a></li>
-    <li><a href="https://samueldonovan1701.github.io/SharpTrends/midlookup.html">MID Lookup tool</a></li>
-    <li><a href="https://trends.google.com/trends/">https://trends.google.com/trends/</a></li>
-</ul>
