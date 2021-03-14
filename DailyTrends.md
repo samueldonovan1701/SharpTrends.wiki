@@ -142,13 +142,13 @@
         <td>A list of related search queries</td>
     </tr>
     <tr>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models#article">Articles</a></code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models#article">Articles</a>&gt;</code></td>
         <td><code>Articles</code>
         <td>Empty list</td>
         <td>A list of related articles</td>
     </tr>
     <tr>
-        <td><code><a href="">double</a></code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.double?view=net-5.0">double</a></code></td>
         <td>Traffic</td>
         <td><code>0</code></td>
         <td>An estimate of the trend's traffic</td>
