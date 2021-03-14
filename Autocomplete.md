@@ -87,7 +87,7 @@
 <table>
     <tr>
         <th>Class Name</th>
-        <td colspan=3><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#return">Topic</a></code></td>
+        <td colspan=3><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#returns">Topic</a></code></td>
     </tr>
     <tr>
         <th>Description</th>
@@ -164,6 +164,7 @@ foreach (var topic in data)
 
 <h1>See also</h1>
 <ul>
+    <li><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Explore">Explore</a></li>
     <li><a href="https://samueldonovan1701.github.io/SharpTrends/midlookup.html">MID Lookup tool</a></li>
     <li><a href="https://trends.google.com/trends/">https://trends.google.com/trends/</a></li>
 </ul>
