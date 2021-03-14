@@ -23,19 +23,19 @@
         <th>Function Signature</th>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Topic">Topic</a>&gt;&gt;</code></td>
-        <td><code>AutocompleteAsync(<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#params">AutocompleteParams</a> p)</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#returns">Topic</a>&gt;&gt;</code></td>
+        <td><code>AutocompleteAsync(<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#parameters">AutocompleteParams</a> p)</code></td>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Topic">Topic</a>&gt;&gt;</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#returns">Topic</a>&gt;&gt;</code></td>
         <td><code>AutocompleteAsync(<a href="https://docs.microsoft.com/en-us/dotnet/api/system.string?view=net-5.0">string</a> snippet)</code></td>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Topic">Topic</a>&gt;</code></td>
-        <td><code>Autocomplete(<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#params">AutocompleteParams</a> p)</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#returns">Topic</a>&gt;</code></td>
+        <td><code>Autocomplete(<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#parameters">AutocompleteParams</a> p)</code></td>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Topic">Topic</a>&gt;</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#returns">Topic</a>&gt;</code></td>
         <td><code>Autocomplete(<a href="https://docs.microsoft.com/en-us/dotnet/api/system.string?view=net-5.0">string</a> snippet)</code></td></td>
     </tr>
 </table>
