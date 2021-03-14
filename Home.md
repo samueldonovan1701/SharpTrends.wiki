@@ -4,7 +4,8 @@
 ### Methods
 ### Params
 ### Return Model
-
+### Request URI Format
+### Response JSON Format
 
 ## Model Classes
 
