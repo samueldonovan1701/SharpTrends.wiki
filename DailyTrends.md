@@ -15,7 +15,7 @@
     </tr>
     <tr>
         <th>Namespace</th>
-        <td colspan=2><code>DailyTrends</code></td>
+        <td colspan=2><code>SharpTrends.DailyTrends</code></td>
     </tr>
     <tr>
         <th rowspan=7>Methods</th>
