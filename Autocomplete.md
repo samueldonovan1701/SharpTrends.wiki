@@ -65,7 +65,7 @@
         <th>Description</th>
     </tr>
     <tr>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale">SharpTrends.Locale</a></code></td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale">Locale</a></code></td>
         <td><code>Locale</code></td>
         <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale#default">Locales.Default</a></code></td>
         <td>Determines the response's locale</td>
