@@ -1,5 +1,3 @@
-
-***
 <b>Used to find a given search's <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Topic">Topic</a>.</b>
 
 <h1>Info</h1>
@@ -74,8 +72,8 @@
     </tr>
 </table>
 
-<h2>Topic</h2>
-See <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Topic">Topic</a> class
+<h2>Return Model</h2>
+<h3><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Topic">Topic</a></code></h3>
 
 <h1>Notes</h1>
 <ul>
