@@ -11,7 +11,7 @@
     </tr>
     <tr>
         <th>Description</th>
-        <td>Used to find the trending searches for a given day.</td>
+        <td colspan=2>Used to find the trending searches for a given day</td>
     </tr>
     <tr>
         <th>Namespace</th>
@@ -23,85 +23,141 @@
         <th>Function Signature</th>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TrendingSearch">TrendingSearch</a>&gt;&gt;</code></td>
-        <td><code>DailyTrends(<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#params">DailyTrendsParams</a> p)</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#returns">TrendingSearch</a>&gt;&gt;</code></td>
+        <td><code>DailyTrends(<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#paramters">DailyTrendsParams</a> p)</code></td>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TrendingSearch">TrendingSearch</a>&gt;&gt;</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#returns">TrendingSearch</a>&gt;&gt;</code></td>
         <td><code>DailyTrendsAsync(<a href="https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=net-5.0">DateTime date</a>)</code></td>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TrendingSearch">TrendingSearch</a>&gt;&gt;</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#returns">TrendingSearch</a>&gt;&gt;</code></td>
         <td><code>DailyTrendsAsync()</code></td>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TrendingSearch">TrendingSearch</a>&gt;</code></td>
-        <td><code>DailyTrends(<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#params">DailyTrendsParams</a> p)</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#returns">TrendingSearch</a>&gt;</code></td>
+        <td><code>DailyTrends(<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#parameters">DailyTrendsParams</a> p)</code></td>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TrendingSearch">TrendingSearch</a>&gt;</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#returns">TrendingSearch</a>&gt;</code></td>
         <td><code>DailyTrends(<a href="https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=net-5.0">DateTime date</a>)</code></td></td>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TrendingSearch">TrendingSearch</a>&gt;</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#returns">TrendingSearch</a>&gt;</code></td>
         <td><code>DailyTrends()</code></td></td>
     </tr>
 </table>
 
 
 <h1>Models</h1>
-<h2>Params</h2>
 
+<h2>Parameters</h2>
 <table>
     <tr>
         <th>Class Name</th>
-        <td colspan=3><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#params">AutocompleteParams</a></code>        </td>
+        <td colspan=4><code>DailyTrendsParams</code></td>
     </tr>
     <tr>
         <th>Description</th>
-        <td>DailyTrends Parameters</td>
+        <td colspan=4>DailyTrends Parameters</td>
     </tr>
     <tr>
-        <th colspan=4>Fields</th>
-    </tr>
-    <tr>
+        <th rowspan=6>Fields</th>
         <th>Type</th>
         <th>Field Name</th>
         <th>Default</th>
+        <th>Description</th>
     </tr>
     <tr>
         <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale">Locale</a></code></td>
         <td><code>Locale</code>
         <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale#default">Locales.Default</a></code></td>
+        <td>Determines the response's locale</td>
     </tr>
     <tr>
         <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TimeZone">TimeZone</a></code></td>
         <td><code>TimeZone</code></td>
         <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TimeZone#default">TimeZones.Default</a></code></td>
+        <td>Affects the <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#response">responses' <code>Date</code></a></td>
     </tr>
     <tr>
         <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/GeoCode">GeoCode</a></code></td>
         <td><code>GeoCode</code></td>
         <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/GeoCode#default">GeoCodes.Default</a></code></td>
+        <td>Which geo location's daily trends to retrieve</td>
     </tr>
     <tr>
         <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=net-5.0">DateTime</a></code></td>
         <td><code>Date</code></td>
         <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.datetime.today?view=net-5.0#System_DateTime_Today">DateTime.Today</a></code></td>
+        <td>The date for which to retrieve the trends for</td>
     </tr>
     <tr>
         <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.int32?view=net-5.0">int</a></code></td>
         <td><code>ns</code></td>
         <td><code>15</code></td>
+        <td>Unknown purpose</td>
     </tr>
 </table>
 
 <h2>Return Model</h2>
-<h3><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TrendingSearch">TrendingSearch</a></code></h3>
+<table>
+    <tr>
+        <th>Class Name</th>
+        <td colspan=4><code>TrendingSearch</code></td>
+    </tr>
+    <tr>
+        <th>Description</th>
+        <td colspan=4>Represents a trending search</td>
+    </tr>
+    <tr>
+        <th rowspan=7>Fields</th>
+        <th>Type</th>
+        <th>Field Name</th>
+        <th>Default</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=net-5.0">DateTime</a></code></td>
+        <td><code>Date</code>
+        <td></td>
+        <td>The date associated with the trend</td>
+    </tr>
+    <tr>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.string?view=net-5.0">string</a></code></td>
+        <td><code>Title</code>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.string.empty?view=net-5.0">String.Empty</a></code></td>
+        <td>The trending search's title</td>
+    </tr>
+    <tr>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models#image">Image</a></code></td>
+        <td><code>Image</code>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null">null</a></code></td>
+        <td>A related image</td>
+    </tr>
+    <tr>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.string?view=net-5.0">string</a>&gt;</code></td>
+        <td><code>RelatedQueries</code>
+        <td>Empty list</td>
+        <td>A list of related search queries</td>
+    </tr>
+    <tr>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models#article">Articles</a></code></td>
+        <td><code>Articles</code>
+        <td>Empty list</td>
+        <td>A list of related articles</td>
+    </tr>
+    <tr>
+        <td><code><a href="">double</a></code></td>
+        <td>Traffic</td>
+        <td><code>0</code></td>
+        <td>An estimate of the trend's traffic</td>
+    </tr>
+</table>
 
 <h1>Notes</h1>
 <ul>
-    <li>The purpose of <code>ns</code> is unknown</li>
+    <li>Attempting to retrieve daily trends for a date more than 30 days ago may result in an empty list</li>
 </ul>
 
 <h1> Example </h1>
@@ -111,9 +167,17 @@ var client = new SharpTrends.Client();
 List<TrendingSearch> data = client.DailyTrends();
 foreach (var trendingSearch in data)
 {
-    Console.WriteLine($"{trendingSearch.Title}");
+    Console.WriteLine($"{trendingSearch.Title} ({trendingSearch.Traffic/1000}K)");
 }
 ```
+
+
+<h1>See also</h1>
+<ul>
+    <li><a href="https://trends.google.com/trends/trendingsearches/daily">https://trends.google.com/trends/trendingsearches/daily</a></li>
+    <li><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale">
+
+</ul>
 
 ***
 <h1>Backend</h1>
@@ -177,10 +241,3 @@ foreach (var trendingSearch in data)
     }
 }
 ```
-
-***
-<h1>See also</h1>
-<ul>
-    <li><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TrendingSearch">TrendingSearch</a> class</li>
-    <li><a href="https://trends.google.com/trends/trendingsearches/daily">https://trends.google.com/trends/trendingsearches/daily</a>
-</ul>
