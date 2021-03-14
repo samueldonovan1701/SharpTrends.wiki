@@ -158,9 +158,13 @@ foreach (var topic in data)
     js
     "default":
     {
-        "topics": 
+//List//"topics": 
         [
-            {"mid": string, "title": string, "type": string},
+            {
+//MID//       	"mid": string, 
+//Title//      	"title": string, 
+//Type//       	"type": string
+        	},
             {...}
         ]
     }
