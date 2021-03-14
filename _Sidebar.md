@@ -4,7 +4,8 @@
 # [Explore](https://github.com/samueldonovan1701/SharpTrends/wiki/Explore)
 # [RealTimeTrends](https://github.com/samueldonovan1701/SharpTrends/wiki/RealTimeTrends)
 # [YearInSearch](https://github.com/samueldonovan1701/SharpTrends/wiki/YearInSearch)
-# Widget
+***
+# Widgets
 ## [GeoMap](https://github.com/samueldonovan1701/SharpTrends/wiki/GeoMapWidget)
 ## [NewsStory](https://github.com/samueldonovan1701/SharpTrends/wiki/NewsStoryWidget)
 ## [RelatedQueries](https://github.com/samueldonovan1701/SharpTrends/wiki/RelatedQueriesWidget)
