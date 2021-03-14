@@ -1,5 +1,3 @@
-<b>Used to find a given search's <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Topic">Topic</a>.</b>
-
 <h1>Info</h1>
 
 <table>
@@ -124,8 +122,6 @@
     </tr>
 </table>
 
-
-
 <h1>Notes</h1>
 <ul>
     <li>Not all searches will have associated topics</li>
@@ -165,9 +161,9 @@ foreach (var topic in data)
 }
 ```
 ***
+
 <h1>See also</h1>
 <ul>
     <li><a href="https://samueldonovan1701.github.io/SharpTrends/midlookup.html">MID Lookup tool</a></li>
-    <li><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Topic">Topic</a> class</li>
     <li><a href="https://trends.google.com/trends/">https://trends.google.com/trends/</a></li>
 </ul>
