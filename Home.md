@@ -2,9 +2,8 @@
 
 ## Client Extension Classes
 ### Methods
-### Models
-#### Params
-#### Return Model
+### Params
+### Return Model
 
 
 ## Model Classes
