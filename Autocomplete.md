@@ -65,9 +65,9 @@
         <th>Description</th>
     </tr>
     <tr>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale">Locale</a></code></td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Parameter-Fields#locale">Locale</a></code></td>
         <td><code>Locale</code></td>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale#default">Locales.Default</a></code></td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Parameter-Fields#default-1">Locales.Default</a></code></td>
         <td>Determines the response's locale</td>
     </tr>
     <tr>
@@ -141,7 +141,8 @@ foreach (var topic in data)
 <ul>
     <li><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Explore">Explore</a></li>
     <li><a href="https://samueldonovan1701.github.io/SharpTrends/midlookup.html">MID Lookup tool</a></li>
-    <li><a href="https://trends.google.com/trends/">https://trends.google.com/trends/</a></li>
+    <li><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Parameter-Fields">SharpTrends common parameter fields</a></li>
+    <li><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models">SharpTrends common models</a></li>
 </ul>
 
 ***
