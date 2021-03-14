@@ -8,6 +8,10 @@
         <td colspan=2>Client Extension</td>
     </tr>
     <tr>
+        <th>Description</th>
+        <td colspan=2>Returns a list of suggested <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#return-model">Topics</a> given a text snippet.</td>
+    </tr>
+    <tr>
         <th>Endpoint</th>
         <td colspan=2><code><a href="https://trends.google.com/trends/">https://trends.google.com/trends/</a></code> (Search bar)</td>
     </tr>
@@ -45,7 +49,51 @@
 <table>
     <tr>
         <th>Class Name</th>
-        <td colspan=2><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#params">AutocompleteParams</a></code>        </td>
+        <td colspan=3><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#params">AutocompleteParams</a></code>        </td>
+    </tr>
+    <tr>
+        <th>Description</th>
+        <td colspan=3>Autcomplete Parameters</td>
+    </tr>
+    <tr>
+        <th colspan=4>Fields</th>
+    </tr>
+    <tr>
+        <th>Type</th>
+        <th>Field Name</th>
+        <th>Default</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale">Locale</a></code></td>
+        <td><code>Locale</code>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale#default">Locales.Default</a></code></td>
+        <td>The request's locale</td>
+    </tr>
+    <tr>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TimeZone">TimeZone</a></code></td>
+        <td><code>TimeZone</code></td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TimeZone#default">TimeZones.Default</a></code></td>
+        <td>The request's time zone</td>
+    </tr>
+    <tr>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.string?view=net-5.0">string</a></code></td>
+        <td><code>Snippet</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.string.empty?view=net-5.0">String.Empty</a></code></td>
+        <td>The text to base suggestions off of</td>
+    </tr>
+</table>
+
+<h2>Returns</h2>
+
+<table>
+    <tr>
+        <th>Class Name</th>
+        <td colspan=3><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#return-model">Topic</a></code></td>
+    </tr>
+    <tr>
+        <th>Description</th>
+        <td colspan=3>Represents a language-apathetic searchable topic</td>
     </tr>
     <tr>
         <th colspan=3>Fields</th>
@@ -54,26 +102,29 @@
         <th>Type</th>
         <th>Field Name</th>
         <th>Default</th>
-    </tr>
-    <tr>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale">Locale</a></code></td>
-        <td><code>Locale</code>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale#default">Locales.Default</a></code></td>
-    </tr>
-    <tr>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TimeZone">TimeZone</a></code></td>
-        <td><code>TimeZone</code></td>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TimeZone#default">TimeZones.Default</a></code></td>
+        <th>Description</th>
     </tr>
     <tr>
         <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.string?view=net-5.0">string</a></code></td>
-        <td><code>Snippet</code></td>
+        <td><code>MID</code>
         <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.string.empty?view=net-5.0">String.Empty</a></code></td>
+        <td>A unique identifier</td>
+    </tr>
+    <tr>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.string?view=net-5.0">string</a></code></td>
+        <td><code>Name</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.string.empty?view=net-5.0">String.Empty</a></code></td>
+        <td>A descriptive name</td>
+    </tr>
+    <tr>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.string?view=net-5.0">string</a></code></td>
+        <td><code>Type</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.string.empty?view=net-5.0">String.Empty</a></code></td>
+        <td>A descriptive categorization</td>
     </tr>
 </table>
 
-<h2>Return Model</h2>
-<h3><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Topic">Topic</a></code></h3>
+
 
 <h1>Notes</h1>
 <ul>
