@@ -6,12 +6,12 @@
         <td colspan=2>Client Extension</td>
     </tr>
     <tr>
-        <th>Description</th>
-        <td colspan=2>Returns a list of suggested <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#returns">Topics</a> given a text snippet.</td>
-    </tr>
-    <tr>
         <th>Endpoint</th>
         <td colspan=2><code><a href="https://trends.google.com/trends/">https://trends.google.com/trends/</a></code> (Search bar)</td>
+    </tr>
+    <tr>
+        <th>Description</th>
+        <td colspan=2>Returns a list of suggested <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#returns">Topics</a> given a text snippet.</td>
     </tr>
     <tr>
         <th>Namespace</th>
@@ -42,21 +42,23 @@
 
 
 <h1>Models</h1>
-<h2>Params</h2>
+<h2>Parameters</h2>
 
 <table>
     <tr>
         <th>Class Name</th>
-        <td colspan=3><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#params">AutocompleteParams</a></code>        </td>
+        <td colspan=4><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#params">AutocompleteParams</a></code>        </td>
     </tr>
     <tr>
         <th>Description</th>
-        <td colspan=3>Autcomplete Parameters</td>
+        <td colspan=4>Autcomplete parameters</td>
     </tr>
     <tr>
-        <th colspan=4>Fields</th>
+        <th>Namespace</th>
+        <td colspan=4><code>SharpTrends.Autocomplete</code></td>
     </tr>
     <tr>
+        <th rowspan=4>Fields</th>
         <th>Type</th>
         <th>Field Name</th>
         <th>Default</th>
@@ -87,16 +89,18 @@
 <table>
     <tr>
         <th>Class Name</th>
-        <td colspan=3><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#returns">Topic</a></code></td>
+        <td colspan=4><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#returns">Topic</a></code></td>
     </tr>
     <tr>
         <th>Description</th>
-        <td colspan=3>Represents a language-apathetic searchable topic</td>
+        <td colspan=4>Represents a language-apathetic searchable topic</td>
     </tr>
     <tr>
-        <th colspan=3>Fields</th>
+        <th>Namespace</th>
+        <td colspan=4><code>SharpTrends</code></td>
     </tr>
     <tr>
+        <th rowspan=4>Fields</th>
         <th>Type</th>
         <th>Field Name</th>
         <th>Default</th>
