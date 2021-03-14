@@ -42,7 +42,7 @@
 
 
 <h1>Models</h1>
-<h2>Params</h2>
+<h2>Parameters</h2>
 
 <table>
     <tr>
