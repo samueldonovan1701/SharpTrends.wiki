@@ -47,11 +47,11 @@
 <table>
     <tr>
         <th>Class Name</th>
-        <td colspan=4><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#params">AutocompleteParams</a></code>        </td>
+        <td colspan=4><code>AutocompleteParams</code></td>
     </tr>
     <tr>
         <th>Description</th>
-        <td colspan=4>Autcomplete parameters</td>
+        <td colspan=4>Autocomplete request parameters</td>
     </tr>
     <tr>
         <th>Namespace</th>
