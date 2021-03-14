@@ -83,7 +83,7 @@
 <table>
     <tr>
         <th>Class Name</th>
-        <td colspan=4><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#returns">Topic</a></code></td>
+        <td colspan=4><code>Topic</code></td>
     </tr>
     <tr>
         <th>Description</th>
