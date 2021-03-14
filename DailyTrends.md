@@ -210,7 +210,7 @@ foreach (var trendingSearch in data)
             {
 //Date//        "date": string, 
                 "formattedDate": string, 
-                "trendingSearches":
+//List//        "trendingSearches":
                 [
                     {
 //Articles//			"articles":
