@@ -7,7 +7,7 @@
     </tr>
     <tr>
         <th>Endpoint</th>
-        <td colspan=2><code><a href="https://trends.google.com/trends/yis/2020/"></a>https://trends.google.com/trends/yis/YYYY/GEOCODE/</code></td>
+        <td colspan=2><code><a href="https://trends.google.com/trends/yis/2020/"></a>https://trends.google.com/trends/yis/{YYYY}/{GEOCODE}/</code></td>
     </tr>
     <tr>
         <th>Description</th>
