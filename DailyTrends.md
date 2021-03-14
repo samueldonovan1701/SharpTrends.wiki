@@ -15,7 +15,7 @@
     </tr>
     <tr>
         <th>Namespace</th>
-        <td colspan=2><code>SharpTrends.DailyTrends</code></td>
+        <td colspan=2><code>DailyTrends</code></td>
     </tr>
     <tr>
         <th rowspan=7>Methods</th>
@@ -69,19 +69,19 @@
         <th>Description</th>
     </tr>
     <tr>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale">SharpTrends.Locale</a></code></td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale">Locale</a></code></td>
         <td><code>Locale</code>
         <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale#default">Locales.Default</a></code></td>
         <td>Determines the response's locale</td>
     </tr>
     <tr>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TimeZone">SharpTrends.TimeZone</a></code></td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TimeZone">TimeZone</a></code></td>
         <td><code>TimeZone</code></td>
         <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TimeZone#default">TimeZones.Default</a></code></td>
         <td>Affects the <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#response">response's <code>Date</code></a></td>
     </tr>
     <tr>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/GeoCode">SharpTrends.GeoCode</a></code></td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/GeoCode">GeoCode</a></code></td>
         <td><code>GeoCode</code></td>
         <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/GeoCode#default">GeoCodes.Default</a></code></td>
         <td>Which location's daily trends to retrieve</td>
@@ -130,7 +130,7 @@
         <td>The trending search's title</td>
     </tr>
     <tr>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models#image">SharpTrends.Image</a></code></td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models#image">Image</a></code></td>
         <td><code>Image</code>
         <td><code><a href="https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null">null</a></code></td>
         <td>A related image</td>
@@ -142,9 +142,9 @@
         <td>A list of related search queries</td>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models#article">SharpTrends.Article</a>&gt;</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models#article">Article</a>&gt;</code></td>
         <td><code>Articles</code>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">new List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models#article">SharpTrends.Article</a>&gt;()</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">new List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models#article">Article</a>&gt;()</code></td>
         <td>A list of related articles</td>
     </tr>
     <tr>
