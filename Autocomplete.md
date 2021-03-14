@@ -148,7 +148,7 @@ foreach (var topic in data)
 ***
 <h1>Backend</h1>
 <h2>Request URI Format</h2>
-<code>https://trends.google.com/trends/api/autocomplete/<b>{Snippet}</b>?hl=<b>{Locale.Code}</b>&tz=<b>{-TimeZone.UTC_Offset.Minutes}</b></code>
+<code>https://trends.google.com/trends/api/autocomplete/<b>{Snippet}</b>?hl=<b>{Locale.Code}</b></code>
 
 <h2>Response JSON Format</h2>
 
