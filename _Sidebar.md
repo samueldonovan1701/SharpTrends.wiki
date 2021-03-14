@@ -1,5 +1,5 @@
 # [Home](https://github.com/samueldonovan1701/SharpTrends/wiki/)
-# [Autocomplete](https://github.com/samueldonovan1701/SharpTrends/wiki/Autocompelete)
+# [Autocomplete](https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete)
 # [DailyTrends](https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends)
 # [Explore](https://github.com/samueldonovan1701/SharpTrends/wiki/Explore)
 # [RealTimeTrends](https://github.com/samueldonovan1701/SharpTrends/wiki/RealTimeTrends)
