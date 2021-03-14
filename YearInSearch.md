@@ -144,6 +144,7 @@
     <li>Selecting an invalid GeoCode/Year pair will result in an empty list</li>
     <li>Results are available the year <b>after</b> the year has past</li>
     <li>The earliest year available is 2001</li>
+    <li>Each list will have exactly 10 items</li>
 </ul>
 
 <h1>Example</h1>
