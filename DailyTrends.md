@@ -203,17 +203,17 @@ foreach (var trendingSearch in data)
 {
     "default":
     {
-        "endDateForNExtRequest": string,
+        "endDateForNextRequest": string,
         "rssFeedPageUrl": string,
         "trendingSearchesDays": 
         [
             {
-                "date": string, 
+//Date//        "date": string, 
                 "formattedDate": string, 
                 "trendingSearches":
                 [
                     {
-                        "articles":
+//Articles//			"articles":
                         [
                             {
                                 "image":
@@ -230,19 +230,19 @@ foreach (var trendingSearch in data)
                             },
                             {...}
                         ],
-                        "formattedTraffic": string,
-                        "image":
+//Traffic//             "formattedTraffic": string,
+//Image//               "image":
                         {
                             "imageUrl": string,
                             "newsUrl": string,
                             "source": string
                         },
-                        "relatedQueries": [],
+//RelatedQueries//		"relatedQueries": [],
                         "shareUrl": string,
                         "title":
                         {
                             "exploreLink": string,
-                            "query": string
+//Title//                   "query": string
                         }
                     },
                     {...}
