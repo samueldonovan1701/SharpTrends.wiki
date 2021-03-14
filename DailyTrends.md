@@ -90,8 +90,8 @@ Used to find the trending searches for a given day.
     </tr>
 </table>
 
-<h2>TrendingSearch</h2>
-See <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TrendingSearch">TrendingSearch</a> class
+<h2>Return Model</h2>
+<h3><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TrendingSearch">TrendingSearch</a></h3>
 
 <h1>Notes</h1>
 <ul>
