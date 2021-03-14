@@ -69,28 +69,28 @@
         <th>Description</th>
     </tr>
     <tr>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale">Locale</a></code></td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale">SharpTrends.Locale</a></code></td>
         <td><code>Locale</code>
         <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale#default">Locales.Default</a></code></td>
         <td>Determines the response's locale</td>
     </tr>
     <tr>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TimeZone">TimeZone</a></code></td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TimeZone">SharpTrends.TimeZone</a></code></td>
         <td><code>TimeZone</code></td>
         <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TimeZone#default">TimeZones.Default</a></code></td>
-        <td>Affects the <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#response">responses' <code>Date</code></a></td>
+        <td>Affects the <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#response">response's <code>Date</code></a></td>
     </tr>
     <tr>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/GeoCode">GeoCode</a></code></td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/GeoCode">SharpTrends.GeoCode</a></code></td>
         <td><code>GeoCode</code></td>
         <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/GeoCode#default">GeoCodes.Default</a></code></td>
-        <td>Which geo location's daily trends to retrieve</td>
+        <td>Which location's daily trends to retrieve</td>
     </tr>
     <tr>
         <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=net-5.0">DateTime</a></code></td>
         <td><code>Date</code></td>
         <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.datetime.today?view=net-5.0#System_DateTime_Today">DateTime.Today</a></code></td>
-        <td>The date for which to retrieve the trends for</td>
+        <td>The date for which to retrieve trends for</td>
     </tr>
     <tr>
         <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.int32?view=net-5.0">int</a></code></td>
@@ -120,7 +120,7 @@
     <tr>
         <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=net-5.0">DateTime</a></code></td>
         <td><code>Date</code>
-        <td></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.datetime.minvalue?view=net-5.0">DateTime.MinValue</a></code></td>
         <td>The date associated with the trend</td>
     </tr>
     <tr>
@@ -138,19 +138,19 @@
     <tr>
         <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.string?view=net-5.0">string</a>&gt;</code></td>
         <td><code>RelatedQueries</code>
-        <td>Empty list</td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">new List</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.string?view=net-5.0">string</a>&gt;()</code></td>
         <td>A list of related search queries</td>
     </tr>
     <tr>
         <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models#article">SharpTrends.Article</a>&gt;</code></td>
         <td><code>Articles</code>
-        <td>Empty list</td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">new List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models#article">SharpTrends.Article</a>&gt;()</code></td>
         <td>A list of related articles</td>
     </tr>
     <tr>
         <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.double?view=net-5.0">double</a></code></td>
-        <td>Traffic</td>
-        <td><code>0</code></td>
+        <td><code>Traffic</code></td>
+        <td><code>-1</code></td>
         <td>An estimate of the trend's traffic</td>
     </tr>
 </table>
