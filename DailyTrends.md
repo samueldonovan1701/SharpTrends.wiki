@@ -73,21 +73,21 @@
         <th>Description</th>
     </tr>
     <tr>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale">Locale</a></code></td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Parameter-Fields#locale">Locale</a></code></td>
         <td><code>Locale</code>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale#default">Locales.Default</a></code></td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Parameter-Fields#default-1">Locales.Default</a></code></td>
         <td>Determines the response's locale</td>
     </tr>
     <tr>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TimeZone">TimeZone</a></code></td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Parameter-Fields#timezone">TimeZone</a></code></td>
         <td><code>TimeZone</code></td>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/TimeZone#default">TimeZones.Default</a></code></td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Parameter-Fields#default-2">TimeZones.Default</a></code></td>
         <td>Affects the <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#response">response's <code>Date</code></a></td>
     </tr>
     <tr>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/GeoCode">GeoCode</a></code></td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Parameter-Fields#geocode">GeoCode</a></code></td>
         <td><code>GeoCode</code></td>
-        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/GeoCode#default">GeoCodes.Default</a></code></td>
+        <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Parameter-Fields#default">GeoCodes.Default</a></code></td>
         <td>Which location's daily trends to retrieve</td>
     </tr>
     <tr>
@@ -183,8 +183,9 @@ foreach (var trendingSearch in data)
 <h1>See also</h1>
 <ul>
     <li><a href="https://trends.google.com/trends/trendingsearches/daily">https://trends.google.com/trends/trendingsearches/daily</a></li>
-    <li><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Locale">
-
+    <li><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models#image">SharpTrends.Image</a></code></li>
+    <li><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models">SharpTrends.Article</a></code></li>
+    <li><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Parameter-Fields">Common parameter fields</a></li>
 </ul>
 
 ***
