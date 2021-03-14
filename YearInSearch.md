@@ -186,11 +186,11 @@ foreach(var kvp in data)
     "topCharts":
     [
         {
-            listTitle: string, //Key
-            listItems:         //List
+//Key//     listTitle: string,
+//List//    listItems:
             [
                 {
-                    title: string, //List items
+//List Items//      title: string,
                     exploreQuery: string
                 },
                 {...}
