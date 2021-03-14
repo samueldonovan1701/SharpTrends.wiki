@@ -11,7 +11,7 @@
     </tr>
     <tr>
         <th>Description</th>
-        <td colspan=2>Used to find the trending searches for a given day</td>
+        <td colspan=2>Returns a list trending searches for a given day</td>
     </tr>
     <tr>
         <th>Namespace</th>
@@ -166,6 +166,8 @@
 <h1>Notes</h1>
 <ul>
     <li>Attempting to retrieve daily trends for a date more than 30 days ago may result in an empty list</li>
+    <li>A single day will have 10 trending searches</li>
+    <li>When searching the current day, less than 10 items may be returned</li>
 </ul>
 
 <h1> Example </h1>
