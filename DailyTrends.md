@@ -1,5 +1,3 @@
-Used to find the trending searches for a given day.
-
 <h1>Info</h1>
 
 <table>
@@ -10,6 +8,10 @@ Used to find the trending searches for a given day.
     <tr>
         <th>Endpoint</th>
         <td colspan=2><code><a href="https://trends.google.com/trends/trendingsearches/daily">https://trends.google.com/trends/trendingsearches/daily</a></code></td>
+    </tr>
+    <tr>
+        <th>Description</th>
+        <td>Used to find the trending searches for a given day.</td>
     </tr>
     <tr>
         <th>Namespace</th>
@@ -53,10 +55,14 @@ Used to find the trending searches for a given day.
 <table>
     <tr>
         <th>Class Name</th>
-        <td colspan=2><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#params">AutocompleteParams</a></code>        </td>
+        <td colspan=3><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#params">AutocompleteParams</a></code>        </td>
     </tr>
     <tr>
-        <th colspan=3>Fields</th>
+        <th>Description</th>
+        <td>DailyTrends Parameters</td>
+    </tr>
+    <tr>
+        <th colspan=4>Fields</th>
     </tr>
     <tr>
         <th>Type</th>
