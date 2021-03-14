@@ -59,7 +59,7 @@
     </tr>
     <tr>
         <th>Description</th>
-        <td colspan=4>DailyTrends Parameters</td>
+        <td colspan=4>DailyTrends request parameters</td>
     </tr>
     <tr>
         <th>Namespace</th>
