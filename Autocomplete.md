@@ -7,7 +7,7 @@
     </tr>
     <tr>
         <th>Description</th>
-        <td colspan=2>Returns a list of suggested <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#return-model">Topics</a> given a text snippet.</td>
+        <td colspan=2>Returns a list of suggested <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#returns">Topics</a> given a text snippet.</td>
     </tr>
     <tr>
         <th>Endpoint</th>
@@ -87,7 +87,7 @@
 <table>
     <tr>
         <th>Class Name</th>
-        <td colspan=3><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#return-model">Topic</a></code></td>
+        <td colspan=3><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Autocomplete#return">Topic</a></code></td>
     </tr>
     <tr>
         <th>Description</th>
