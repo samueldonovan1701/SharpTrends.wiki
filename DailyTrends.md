@@ -185,7 +185,8 @@ foreach (var trendingSearch in data)
     <li><a href="https://trends.google.com/trends/trendingsearches/daily">https://trends.google.com/trends/trendingsearches/daily</a></li>
     <li><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models#image">SharpTrends.Image</a></code></li>
     <li><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models">SharpTrends.Article</a></code></li>
-    <li><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Parameter-Fields">Common parameter fields</a></li>
+    <li><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Parameter-Fields">SharpTrends common parameter fields</a></li>
+    <li><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Models">SharpTrends common models</a></li>
 </ul>
 
 ***
