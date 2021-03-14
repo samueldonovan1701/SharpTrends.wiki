@@ -62,6 +62,10 @@
         <td colspan=4>DailyTrends Parameters</td>
     </tr>
     <tr>
+        <th>Namespace</th>
+        <td colspan=2><code>SharpTrends.DailyTrends</code></td>
+    </tr>
+    <tr>
         <th rowspan=6>Fields</th>
         <th>Type</th>
         <th>Field Name</th>
@@ -109,6 +113,10 @@
     <tr>
         <th>Description</th>
         <td colspan=4>Represents a trending search</td>
+    </tr>
+    <tr>
+        <th>Namespace</th>
+        <td colspan=2><code>SharpTrends.DailyTrends</code></td>
     </tr>
     <tr>
         <th rowspan=7>Fields</th>
