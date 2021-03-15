@@ -266,8 +266,14 @@
 
 ```csharp
 var client = new SharpTrends.Client();
-List<Topic> data = client.;
+List<NewsStoryWidget> widgets = client.RealTimeTrends();
 
+for(int i = 0; i < 10; i++)
+{
+    NewsStory story = client.GetWidget(widgets[i]);
+    Console.WriteLine(story.Title);
+    Console.WriteLine($"\t{story.Description}");
+}
 ```
 
 <h1>See also</h1>
