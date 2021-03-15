@@ -11,7 +11,7 @@
     </tr>
     <tr>
         <th>Description</th>
-        <td colspan=2>Returns a list of currently trending searches</td>
+        <td colspan=2>Returns a list <code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/NewsStoryWidget">NewsStoryWidget</a></code>s that can be used to retrive the currently trending stories</td>
     </tr>
     <tr>
         <th>Namespace</th>
