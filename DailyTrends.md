@@ -208,12 +208,12 @@ foreach (var trendingSearch in data)
         "trendingSearchesDays": 
         [
             {
-//Date//        "date": string, 
+/*Date*/        "date": string, 
                 "formattedDate": string, 
-//List//        "trendingSearches":
+/*List*/        "trendingSearches":
                 [
                     {
-//Articles//		"articles":
+/*Articles*/		"articles":
                         [
                             {
                                 "image":
@@ -230,19 +230,19 @@ foreach (var trendingSearch in data)
                             },
                             {...}
                         ],
-//Traffic//             "formattedTraffic": string,
-//Image//               "image":
+/*Traffic*/             "formattedTraffic": string,
+/*Image*/               "image":
                         {
                             "imageUrl": string,
                             "newsUrl": string,
                             "source": string
                         },
-//RelatedQueries//		"relatedQueries": [],
+/*RelatedQueries*/		"relatedQueries": [],
                         "shareUrl": string,
                         "title":
                         {
                             "exploreLink": string,
-//Title//                   "query": string
+/*Title*/                   "query": string
                         }
                     },
                     {...}
