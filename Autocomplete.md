@@ -155,15 +155,14 @@ foreach (var topic in data)
 ```
 )]}',
 {
-    js
     "default":
     {
-//List//"topics": 
+/*List*/"topics": 
         [
             {
-//MID//       	"mid": string, 
-//Title//      	"title": string, 
-//Type//       	"type": string
+/*MID*/       	"mid": string, 
+/*Title*/      	"title": string, 
+/*Type*/       	"type": string
         	},
             {...}
         ]
