@@ -82,7 +82,7 @@
         <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Parameter-Fields#timezone">TimeZone</a></code></td>
         <td><code>TimeZone</code></td>
         <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Parameter-Fields#default-2">TimeZones.Default</a></code></td>
-        <td>Affects the <a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#response">response's <code>Date</code></a></td>
+        <td>Affects the response's time stamps</td>
     </tr>
     <tr>
         <td><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Common-Parameter-Fields#geocode">GeoCode</a></code></td>
