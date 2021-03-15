@@ -23,19 +23,19 @@
         <th>Function Signature</th>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Widgets#newstorywidget">NewsStoryWidget</a>&gt;&gt;</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/NewsStoryWidget">NewsStoryWidget</a>&gt;&gt;</code></td>
         <td><code>RealTimeTrends(<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/RealTimeTrends#parameters">RealTimeTrendsParams</a> p)</code></td>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Widgets#newstorywidget">NewsStoryWidget</a>&gt;&gt;</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/NewsStoryWidget">NewsStoryWidget</a>&gt;&gt;</code></td>
         <td><code>RealTimeTrends()</code></td>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Widgets#newstorywidget">NewsStoryWidget</a>&gt;</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/NewsStoryWidget">NewsStoryWidget</a>&gt;</code></td>
         <td><code>RealTimeTrends(<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/RealTimeTrends#parameters">RealTimeTrendsParams</a> p)</code></td>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/Widgets#newstorywidget">NewsStoryWidget</a>&gt;</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/NewsStoryWidget">NewsStoryWidget</a>&gt;</code></td>
         <td><code>RealTimeTrends()</code></td>
     </tr>
 </table>
