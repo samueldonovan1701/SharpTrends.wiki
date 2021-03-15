@@ -211,7 +211,7 @@
 <table>
     <tr>
         <th>Class Name</th>
-        <td colspan=4><code>NewsStoryWidget</code></td>
+        <td colspan=4><code><a href="https://github.com/samueldonovan1701/SharpTrends/wiki/NewsStoryWidget">NewsStoryWidget</a></code></td>
     </tr>
     <tr>
         <th>Description</th>
