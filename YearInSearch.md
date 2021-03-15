@@ -140,7 +140,7 @@
 
 <h1>Notes</h1>
 <ul>
-    <li>Not every geo code will have results for every year (we are working on a tool where you can look up which are when)</li>
+    <li>Not every geo code will have results for every year  (a task had been made to make a lookup tool/list)</li>
     <li>Selecting an invalid GeoCode/Year pair will result in an empty list</li>
     <li>Using geo codes more specific than just the country will result in undefined behaviour</li>
     <li>Results are available the year <b>after</b> the year has past</li>
