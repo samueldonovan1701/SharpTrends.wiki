@@ -23,27 +23,27 @@
         <th>Function Signature</th>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#return-model">TrendingSearch</a>&gt;&gt;</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#returns">TrendingSearch</a>&gt;&gt;</code></td>
         <td><code>DailyTrends(<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#paramters">DailyTrendsParams</a> p)</code></td>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#return-model">TrendingSearch</a>&gt;&gt;</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#returns">TrendingSearch</a>&gt;&gt;</code></td>
         <td><code>DailyTrendsAsync(<a href="https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=net-5.0">DateTime date</a>)</code></td>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#return-model">TrendingSearch</a>&gt;&gt;</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-5.0">Task</a>&lt;<a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#returns">TrendingSearch</a>&gt;&gt;</code></td>
         <td><code>DailyTrendsAsync()</code></td>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#return-model">TrendingSearch</a>&gt;</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#returns">TrendingSearch</a>&gt;</code></td>
         <td><code>DailyTrends(<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#parameters">DailyTrendsParams</a> p)</code></td>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#return-model">TrendingSearch</a>&gt;</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#returns">TrendingSearch</a>&gt;</code></td>
         <td><code>DailyTrends(<a href="https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=net-5.0">DateTime date</a>)</code></td></td>
     </tr>
     <tr>
-        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#return-model">TrendingSearch</a>&gt;</code></td>
+        <td><code><a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-5.0">List</a>&lt;<a href="https://github.com/samueldonovan1701/SharpTrends/wiki/DailyTrends#returns">TrendingSearch</a>&gt;</code></td>
         <td><code>DailyTrends()</code></td></td>
     </tr>
 </table>
@@ -104,7 +104,7 @@
     </tr>
 </table>
 
-<h2>Return Model</h2>
+<h2>Returns</h2>
 <table>
     <tr>
         <th>Class Name</th>
